@@ -23,3 +23,4 @@ else
     done
   fi
 fi# Periodic Table Script
+# Query database for elements
